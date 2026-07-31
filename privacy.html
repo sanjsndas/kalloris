@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalloris · Greenbriar Court · Privacy</title>
+  <meta name="description" content="Privacy policy for Greenbriar Court – how we care for your data like a woodland garden.">
+  <!-- fonts & reset -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:opsz@14..32&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #f6f3ed;
+      color: #1d2b2a;
+      font-family: 'Public Sans', 'Inter', system-ui, sans-serif;
+      line-height: 1.6;
+      padding: 2rem 1.5rem;
+    }
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+    :root {
+      --ink: #1d2b2a;
+      --paper: #f6f3ed;
+      --sage: #6a7a6d;
+      --moss: #3b5241;
+      --gold: #b9926c;
+      --dust: #d9cfc0;
+      --border-soft: #dad2c4;
+      --shadow-soft: 0 12px 30px rgba(29, 43, 42, 0.04);
+      --shadow-card: 0 20px 40px -12px rgba(29, 43, 42, 0.08);
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Instrument Serif', 'Georgia', serif;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+    }
+    a { color: var(--moss); text-decoration: none; }
+    a:hover { color: var(--gold); }
+    /* navigation – floating, asymmetrical */
+    .nav-botanical {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 0 2.8rem 0;
+      border-bottom: 1px solid var(--border-soft);
+      margin-bottom: 3rem;
+      position: relative;
+    }
+    .nav-botanical::after {
+      content: '⟡';
+      font-size: 1.8rem;
+      color: var(--sage);
+      position: absolute;
+      right: 0;
+      bottom: -0.9rem;
+      opacity: 0.3;
+    }
+    .logo {
+      font-family: 'Instrument Serif', serif;
+      font-size: 2.2rem;
+      line-height: 1;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+    .logo span {
+      display: block;
+      font-size: 0.9rem;
+      font-family: 'Public Sans', sans-serif;
+      font-weight: 400;
+      letter-spacing: 0.4em;
+      text-transform: uppercase;
+      color: var(--sage);
+      margin-top: 0.2rem;
+    }
+    .nav-links {
+      display: flex;
+      gap: 2.2rem;
+      font-size: 0.95rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      list-style: none;
+    }
+    .nav-links a {
+      color: var(--ink);
+      border-bottom: 1px solid transparent;
+      transition: 0.2s;
+    }
+    .nav-links a:hover { border-bottom-color: var(--gold); color: var(--moss); }
+
+    /* privacy hero */
+    .privacy-hero {
+      background: #eae5db;
+      padding: 3rem 3.5rem;
+      border-radius: 3rem 1rem 3rem 1rem;
+      margin: 1rem 0 4rem;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+    .privacy-hero h1 {
+      font-size: 3.4rem;
+      line-height: 1.1;
+      margin-bottom: 0.5rem;
+    }
+    .privacy-hero .sub {
+      font-size: 1.1rem;
+      border-left: 4px solid var(--gold);
+      padding-left: 1.5rem;
+      color: #2f423f;
+    }
+    .privacy-hero .motto {
+      background: rgba(255, 255, 255, 0.5);
+      backdrop-filter: blur(4px);
+      padding: 1.8rem 2rem;
+      border-radius: 2rem 0.5rem 2rem 0.5rem;
+      text-align: right;
+      font-family: 'Instrument Serif', serif;
+      font-size: 1.2rem;
+      border: 1px solid white;
+    }
+    .privacy-hero .motto strong {
+      display: block;
+      font-size: 1.8rem;
+      font-weight: 400;
+      color: var(--moss);
+    }
+
+    /* privacy content – like a legal herbarium */
+    .privacy-policy {
+      background: white;
+      padding: 3rem 3.5rem;
+      border-radius: 2rem 0.5rem 2rem 0.5rem;
+      box-shadow: var(--shadow-card);
+      border: 1px solid rgba(218, 210, 196, 0.3);
+      margin: 2rem 0 4rem;
+    }
+    .privacy-policy h2 {
+      font-size: 2.2rem;
+      margin: 2rem 0 0.8rem 0;
+      border-bottom: 1px solid var(--border-soft);
+      padding-bottom: 0.5rem;
+    }
+    .privacy-policy h2:first-of-type {
+      margin-top: 0;
+    }
+    .privacy-policy p {
+      margin: 1.2rem 0;
+      color: #2f423f;
+    }
+    .privacy-policy ul {
+      margin: 0.8rem 0 1.5rem 1.8rem;
+      list-style-type: square;
+      color: #2f423f;
+    }
+    .privacy-policy li {
+      margin: 0.5rem 0;
+    }
+    .privacy-policy .highlight {
+      background: #f4f1ea;
+      padding: 1.5rem 2rem;
+      border-radius: 1rem 0.3rem 1rem 0.3rem;
+      border-left: 6px solid var(--gold);
+      margin: 1.8rem 0;
+    }
+    .privacy-policy .highlight strong {
+      color: var(--moss);
+      font-weight: 600;
+    }
+    .privacy-policy .signature {
+      font-family: 'Instrument Serif', serif;
+      font-size: 1.6rem;
+      color: var(--moss);
+      text-align: right;
+      margin-top: 2.5rem;
+      border-top: 1px solid var(--border-soft);
+      padding-top: 1.5rem;
+    }
+
+    /* footer */
+    .footer-handmade {
+      margin-top: 5rem;
+      padding: 3rem 0 2rem;
+      border-top: 1px solid var(--border-soft);
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 2.5rem;
+      font-size: 0.9rem;
+    }
+    .footer-handmade .col p {
+      margin: 0.6rem 0;
+      color: #3b4f4a;
+    }
+    .footer-handmade .col a {
+      display: block;
+      margin: 0.4rem 0;
+      color: var(--ink);
+      border-bottom: 1px dotted transparent;
+      width: fit-content;
+    }
+    .footer-handmade .col a:hover { border-bottom-color: var(--gold); }
+    .footer-handmade .logo-mini {
+      font-family: 'Instrument Serif', serif;
+      font-size: 1.8rem;
+    }
+    .footer-handmade .logo-mini span {
+      display: block;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      font-family: 'Public Sans', sans-serif;
+      color: var(--sage);
+    }
+
+    @media (max-width: 900px) {
+      .privacy-hero { grid-template-columns: 1fr; padding: 2rem; }
+      .privacy-policy { padding: 2rem; }
+      .footer-handmade { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 600px) {
+      .nav-botanical { flex-direction: column; align-items: start; gap: 1rem; }
+      .nav-links { flex-wrap: wrap; gap: 1.2rem; }
+      .footer-handmade { grid-template-columns: 1fr; }
+      .privacy-hero h1 { font-size: 2.6rem; }
+      .privacy-policy { padding: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <!-- navigation -->
+  <nav class="nav-botanical">
+    <div class="logo">Kalloris <span>Greenbriar Court</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="terms.html">Terms Of Privacy</a></li>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="cookies.html">Cookies Policy</a></li>
+      <li><a href="categories.html">Categories</a></li>
+      <li><a href="disclamier.html">Disclaimer</a></li>
+    </ul>
+  </nav>
+
+  <!-- privacy hero (matches contact hero style) -->
+  <div class="privacy-hero">
+    <div>
+      <h1>Privacy Policy</h1>
+      <div class="sub">How we tend to your data — with the same care as our woodland garden.</div>
+    </div>
+    <div class="motto">
+      <strong>“Trust grows slowly.”</strong>
+      <span style="display:block; font-size:0.9rem; font-family:'Public Sans',sans-serif; margin-top:0.3rem;">Last updated: 28 July 2026</span>
+    </div>
+  </div>
+
+  <!-- privacy policy content -->
+  <div class="privacy-policy">
+    <h2>🌱 Our commitment</h2>
+    <p>At Kalloris · Greenbriar Court, we believe that privacy is a fundamental right — like the quiet of an ancient hedgerow. This policy explains how we collect, use, and protect your personal information when you visit our website or correspond with us.</p>
+
+    <div class="highlight">
+      <strong>📜 In brief:</strong> We collect only what you give us. We never sell your data. We protect it like a rare herbarium specimen.
+    </div>
+
+    <h2>What we collect</h2>
+    <p>We may collect the following information when you interact with us:</p>
+    <ul>
+      <li><strong>Contact forms:</strong> Name, email address, and any message you choose to send.</li>
+      <li><strong>Newsletter sign-ups:</strong> Email address (only if you opt in).</li>
+      <li><strong>Comments or inquiries:</strong> Information you provide in public or private correspondence.</li>
+      <li><strong>Usage data:</strong> Anonymous analytics (via our self‑hosted, privacy‑first statistics) to understand which pages are most visited — no tracking cookies are used without consent.</li>
+    </ul>
+
+    <h2>How we use your data</h2>
+    <p>We use your information solely for the following purposes:</p>
+    <ul>
+      <li>To respond to your inquiries and messages.</li>
+      <li>To send you occasional updates about the Greenbriar Court (only if you have subscribed).</li>
+      <li>To improve our website and content.</li>
+      <li>To comply with legal obligations.</li>
+    </ul>
+    <p>We will never share, sell, or rent your personal data to third parties for marketing purposes. Any third‑party service providers (e.g., email delivery) are carefully vetted and bound by strict confidentiality.</p>
+
+    <h2>Your rights</h2>
+    <p>You have the right to:</p>
+    <ul>
+      <li>Access the personal data we hold about you.</li>
+      <li>Request correction or deletion of your data.</li>
+      <li>Withdraw consent at any time (if you have given it).</li>
+      <li>Object to processing in certain circumstances.</li>
+    </ul>
+    <p>To exercise these rights, simply write to us at <a href="mailto:privacy@kalloris.garden">privacy@kalloris.garden</a> — we will respond within 30 days.</p>
+
+    <h2>Data security</h2>
+    <p>We treat your data like a rare manuscript: stored securely, accessed only by those who need it, and protected with industry‑standard encryption. Our website uses HTTPS, and we regularly review our security practices.</p>
+
+    <h2>Cookies</h2>
+    <p>We use minimal cookies — only essential ones for functionality (like remembering your preferences). We do not use tracking or advertising cookies. For full details, please see our <a href="cookies.html">Cookies Policy</a>.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If we ever update this policy, we will post the new version here with a revised date. We encourage you to review it periodically.</p>
+
+    <div class="signature">
+      — The Greenbriar Court Stewards
+    </div>
+  </div>
+
+  <!-- footer -->
+  <footer class="footer-handmade">
+    <div class="col">
+      <div class="logo-mini">Kalloris <span>Greenbriar Court</span></div>
+      <p style="margin-top:0.8rem; max-width: 260px;">A hand‑bound herbarium journal for the curious gardener. Established 2026.</p>
+    </div>
+    <div class="col">
+      <strong>Explore</strong>
+      <a href="#">Blog</a>
+      <a href="#">Categories</a>
+      <a href="#">Authors</a>
+      <a href="#">Archive</a>
+    </div>
+    <div class="col">
+      <strong>Information</strong>
+      <a href="#">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="#">FAQ</a>
+      <a href="#">Resources</a>
+    </div>
+    <div class="col">
+      <strong>Policies</strong>
+      <a href="#">Privacy &amp; Terms</a>
+      <a href="#">Cookie policy</a>
+      <a href="#">Disclaimer</a>
+      <a href="#">Editorial policy</a>
+    </div>
+  </footer>
+  <div style="margin-top:2rem; padding-top:1rem; border-top:1px solid #ddd6c8; font-size:0.75rem; display:flex; justify-content:space-between; flex-wrap:wrap;">
+    <span>© 2026 Kalloris · Greenbriar Court. All rights reserved.</span>
+    <span>🌿 Sitemap · Privacy · Terms</span>
+  </div>
+</div>
+</body>
+</html>

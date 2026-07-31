@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About · Kalloris Greenbriar Court · herbarium journal</title>
+  <meta name="description" content="About the Greenbriar Court – the philosophy, people, and craft behind Kalloris herbarium journal.">
+  <!-- fonts & reset -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:opsz@14..32&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #f6f3ed;
+      color: #1d2b2a;
+      font-family: 'Public Sans', 'Inter', system-ui, sans-serif;
+      line-height: 1.6;
+      padding: 2rem 1.5rem;
+    }
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+    :root {
+      --ink: #1d2b2a;
+      --paper: #f6f3ed;
+      --sage: #6a7a6d;
+      --moss: #3b5241;
+      --gold: #b9926c;
+      --dust: #d9cfc0;
+      --border-soft: #dad2c4;
+      --shadow-soft: 0 12px 30px rgba(29, 43, 42, 0.04);
+      --shadow-card: 0 20px 40px -12px rgba(29, 43, 42, 0.08);
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Instrument Serif', 'Georgia', serif;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+    }
+    a { color: var(--moss); text-decoration: none; }
+    a:hover { color: var(--gold); }
+    /* navigation – floating, asymmetrical */
+    .nav-botanical {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 0 2.8rem 0;
+      border-bottom: 1px solid var(--border-soft);
+      margin-bottom: 3rem;
+      position: relative;
+    }
+    .nav-botanical::after {
+      content: '⟡';
+      font-size: 1.8rem;
+      color: var(--sage);
+      position: absolute;
+      right: 0;
+      bottom: -0.9rem;
+      opacity: 0.3;
+    }
+    .logo {
+      font-family: 'Instrument Serif', serif;
+      font-size: 2.2rem;
+      line-height: 1;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+    .logo span {
+      display: block;
+      font-size: 0.9rem;
+      font-family: 'Public Sans', sans-serif;
+      font-weight: 400;
+      letter-spacing: 0.4em;
+      text-transform: uppercase;
+      color: var(--sage);
+      margin-top: 0.2rem;
+    }
+    .nav-links {
+      display: flex;
+      gap: 2.2rem;
+      font-size: 0.95rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+    }
+    .nav-links a {
+      color: var(--ink);
+      border-bottom: 1px solid transparent;
+      transition: 0.2s;
+    }
+    .nav-links a:hover { border-bottom-color: var(--gold); color: var(--moss); }
+
+    /* about page specific */
+    .about-header {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      margin-bottom: 4rem;
+      align-items: center;
+    }
+    .about-header h1 {
+      font-size: 3.8rem;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+    }
+    .about-header .subhead {
+      font-size: 1.3rem;
+      border-left: 6px solid var(--gold);
+      padding-left: 2rem;
+      color: #2f423f;
+    }
+    .about-header .subhead em {
+      font-style: italic;
+      font-family: 'Instrument Serif', serif;
+    }
+    .about-stat {
+      background: #eae5db;
+      padding: 2rem 2.5rem;
+      border-radius: 2rem 0.5rem 2rem 0.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1.5rem;
+      margin: 1.5rem 0 2.5rem;
+    }
+    .about-stat span {
+      font-size: 1.1rem;
+    }
+    .about-stat strong {
+      display: block;
+      font-size: 2.5rem;
+      font-weight: 400;
+      font-family: 'Instrument Serif', serif;
+      color: var(--moss);
+    }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 2rem;
+      margin: 3rem 0 4rem;
+    }
+    .about-card {
+      background: white;
+      padding: 2rem 2rem 2.5rem;
+      border-radius: 1.5rem 0.5rem 1.5rem 0.5rem;
+      box-shadow: var(--shadow-card);
+      border: 1px solid rgba(218, 210, 196, 0.3);
+    }
+    .about-card h3 {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+    }
+    .about-card p {
+      font-size: 0.98rem;
+      color: #2d3f3d;
+    }
+    .about-card .icon {
+      font-size: 2.8rem;
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+    .mission-block {
+      background: #f0ece3;
+      padding: 3rem 3.5rem;
+      border-radius: 2rem 0.5rem 2rem 0.5rem;
+      margin: 3rem 0 4rem;
+      border-left: 12px solid var(--gold);
+    }
+    .mission-block h2 {
+      font-size: 2.6rem;
+      margin-bottom: 0.8rem;
+    }
+    .mission-block p {
+      max-width: 75%;
+      margin: 1rem 0;
+      font-size: 1.05rem;
+    }
+    .team-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+      margin: 2rem 0 3rem;
+      background: #faf8f4;
+      padding: 2.5rem;
+      border-radius: 2rem;
+    }
+    .team-member {
+      border-bottom: 1px dashed var(--dust);
+      padding-bottom: 0.8rem;
+    }
+    .team-member h4 {
+      font-family: 'Public Sans', sans-serif;
+      font-weight: 600;
+      font-size: 1.1rem;
+    }
+    .team-member .role {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--sage);
+    }
+    .footer-handmade {
+      margin-top: 5rem;
+      padding: 3rem 0 2rem;
+      border-top: 1px solid var(--border-soft);
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 2.5rem;
+      font-size: 0.9rem;
+    }
+    .footer-handmade .col p {
+      margin: 0.6rem 0;
+      color: #3b4f4a;
+    }
+    .footer-handmade .col a {
+      display: block;
+      margin: 0.4rem 0;
+      color: var(--ink);
+      border-bottom: 1px dotted transparent;
+      width: fit-content;
+    }
+    .footer-handmade .col a:hover { border-bottom-color: var(--gold); }
+    .footer-handmade .logo-mini {
+      font-family: 'Instrument Serif', serif;
+      font-size: 1.8rem;
+    }
+    .footer-handmade .logo-mini span {
+      display: block;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      font-family: 'Public Sans', sans-serif;
+      color: var(--sage);
+    }
+    @media (max-width: 900px) {
+      .about-header { grid-template-columns: 1fr; gap: 1.5rem; }
+      .about-grid { grid-template-columns: 1fr 1fr; }
+      .team-list { grid-template-columns: 1fr; }
+      .footer-handmade { grid-template-columns: 1fr 1fr; }
+      .mission-block p { max-width: 100%; }
+    }
+    @media (max-width: 600px) {
+      .about-grid { grid-template-columns: 1fr; }
+      .nav-botanical { flex-direction: column; align-items: start; gap: 1rem; }
+      .nav-links { flex-wrap: wrap; gap: 1.2rem; }
+      .footer-handmade { grid-template-columns: 1fr; }
+      .about-stat { flex-direction: column; }
+    }
+    .read-more {
+      font-weight: 500;
+      font-size: 0.9rem;
+      border: 1px solid var(--sage);
+      padding: 0.4rem 1.4rem;
+      border-radius: 40px;
+      display: inline-block;
+      transition: 0.2s;
+      background: transparent;
+      margin-top: 1rem;
+    }
+    .read-more:hover {
+      background: var(--moss);
+      color: white;
+      border-color: var(--moss);
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <!-- navigation (identical to index) -->
+  <nav class="nav-botanical">
+    <div class="logo">Kalloris <span>Greenbriar Court</span></div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html" style="border-bottom-color: var(--gold);">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="terms.html">Terms Of Privacy</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookies.html">Cookies Policy</a>
+      <a href="categories.html">Categories</a>
+      <a href="disclamier.html">Disclaimer</a>
+    </div>
+  </nav>
+
+  <!-- about header: asymmetrical, nature-led -->
+  <div class="about-header">
+    <div>
+      <h1>About the <br>Greenbriar Court</h1>
+      <div class="subhead"><em>a living herbarium,</em> where observation meets craft.</div>
+    </div>
+    <div style="background: #e2d9cb; padding: 1.8rem 2rem; border-radius: 2rem 0.5rem 2rem 0.5rem; border: 1px solid white;">
+      <p style="font-size: 1.1rem; margin-bottom: 0.5rem;">« The garden is not a place, but a relationship — between root and soil, hand and leaf, time and season. »</p>
+      <span style="display: block; text-align: right; font-style: italic; color: var(--sage);">— from the herbarium preface</span>
+    </div>
+  </div>
+
+  <!-- stats / quick facts -->
+  <div class="about-stat">
+    <span><strong>Est. 2026</strong> as a field journal</span>
+    <span><strong>47</strong> botanical notes published</span>
+    <span><strong>14</strong> native species profiled</span>
+    <span><strong>∞</strong> curiosity</span>
+  </div>
+
+  <!-- about grid: philosophy, craft, community -->
+  <div class="about-grid">
+    <div class="about-card">
+      <span class="icon">🌱</span>
+      <h3>Philosophy</h3>
+      <p>Kalloris is rooted in the belief that gardening is a form of deep attention — a practice of listening to the land. We champion slow, ecological methods that honour the mycelial networks and the wisdom of hedgerows.</p>
+    </div>
+    <div class="about-card">
+      <span class="icon">📔</span>
+      <h3>Craft</h3>
+      <p>Every entry in the Greenbriar Court is hand‑researched and field‑tested. From layering techniques to seed stratification, we blend ancient horticultural knowledge with contemporary ecology.</p>
+    </div>
+    <div class="about-card">
+      <span class="icon">🌿</span>
+      <h3>Community</h3>
+      <p>We are a collective of gardeners, botanists, and nature-led creators. Our journal is a shared space — a library of observations, mistakes, and discoveries from the woodland edge.</p>
+    </div>
+  </div>
+
+  <!-- mission block (long-form editorial) -->
+  <div class="mission-block">
+    <h2>Our mission: to cultivate a deeper <br>literacy of the living world.</h2>
+    <p><strong>We believe that every garden, however small, is a herbarium in the making.</strong> The Greenbriar Court is both a physical place and a state of mind — a threshold between the cultivated and the wild. Our work is to document, teach, and inspire a generation of gardeners who see the soil as a living archive.</p>
+    <p>Through detailed essays, seasonal almanacs, and botanical profiles, we aim to reconnect the hand with the land. We are not experts; we are fellow travellers on the path of perennial wisdom.</p>
+    <a href="#" class="read-more" style="background: var(--moss); color: white; border-color: var(--moss);">join the community →</a>
+  </div>
+
+  <!-- team / contributors (unique to about) -->
+  <div style="margin: 3rem 0 1rem;">
+    <h2 style="font-size: 2.4rem; border-bottom: 1px solid var(--dust); padding-bottom: 0.8rem; margin-bottom: 2rem;">⟡ contributors &amp; keepers</h2>
+  </div>
+  <div class="team-list">
+    <div class="team-member">
+      <h4>Elara Moss</h4>
+      <div class="role">head botanist · editor</div>
+      <p style="font-size: 0.9rem; margin-top: 0.3rem;">Elara brings twenty years of woodland ecology to the journal, with a special focus on mycorrhizal networks and native understorey.</p>
+    </div>
+    <div class="team-member">
+      <h4>Thorne Hedgerow</h4>
+      <div class="role">herbalist · field researcher</div>
+      <p style="font-size: 0.9rem; margin-top: 0.3rem;">Thorne's work bridges traditional folk remedies and modern phytotherapy. He manages the Greenbriar Court's medicinal plant collection.</p>
+    </div>
+    <div class="team-member">
+      <h4>Ivy Coles</h4>
+      <div class="role">gardener · illustrator</div>
+      <p style="font-size: 0.9rem; margin-top: 0.3rem;">Ivy's detailed botanical drawings and seasonal observations form the visual backbone of our herbarium. She also curates the seed exchange.</p>
+    </div>
+    <div class="team-member">
+      <h4>Dr. Rowan Birch</h4>
+      <div class="role">soil ecologist · advisor</div>
+      <p style="font-size: 0.9rem; margin-top: 0.3rem;">Rowan is a leading voice in regenerative soil science. He advises on our long‑term experimental plots and compost trials.</p>
+    </div>
+  </div>
+
+  <!-- footer (matching style) -->
+  <footer class="footer-handmade">
+    <div class="col">
+      <div class="logo-mini">Kalloris <span>Greenbriar Court</span></div>
+      <p style="margin-top:0.8rem; max-width: 260px;">A hand‑bound herbarium journal for the curious gardener. Established 2026.</p>
+    </div>
+    <div class="col">
+      <strong>Explore</strong>
+      <a href="#">Blog</a>
+      <a href="#">Categories</a>
+      <a href="#">Authors</a>
+      <a href="#">Archive</a>
+    </div>
+    <div class="col">
+      <strong>Information</strong>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+      <a href="#">FAQ</a>
+      <a href="#">Resources</a>
+    </div>
+    <div class="col">
+      <strong>Policies</strong>
+      <a href="#">Privacy &amp; Terms</a>
+      <a href="#">Cookie policy</a>
+      <a href="#">Disclaimer</a>
+      <a href="#">Editorial policy</a>
+    </div>
+  </footer>
+  <div style="margin-top:2rem; padding-top:1rem; border-top:1px solid #ddd6c8; font-size:0.75rem; display:flex; justify-content:space-between; flex-wrap:wrap;">
+    <span>© 2026 Kalloris · Greenbriar Court. All rights reserved.</span>
+    <span>🌿 Sitemap · Privacy · Terms</span>
+  </div>
+</div>
+</body>
+</html>

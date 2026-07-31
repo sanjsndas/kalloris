@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms · Kalloris Greenbriar Court · herbarium journal</title>
+  <meta name="description" content="Terms of service for the Kalloris Greenbriar Court – guidelines for our herbarium community.">
+  <!-- fonts & reset -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:opsz@14..32&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #f6f3ed;
+      color: #1d2b2a;
+      font-family: 'Public Sans', 'Inter', system-ui, sans-serif;
+      line-height: 1.6;
+      padding: 2rem 1.5rem;
+    }
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+    :root {
+      --ink: #1d2b2a;
+      --paper: #f6f3ed;
+      --sage: #6a7a6d;
+      --moss: #3b5241;
+      --gold: #b9926c;
+      --dust: #d9cfc0;
+      --border-soft: #dad2c4;
+      --shadow-soft: 0 12px 30px rgba(29, 43, 42, 0.04);
+      --shadow-card: 0 20px 40px -12px rgba(29, 43, 42, 0.08);
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Instrument Serif', 'Georgia', serif;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+    }
+    a { color: var(--moss); text-decoration: none; }
+    a:hover { color: var(--gold); }
+    /* navigation – floating, asymmetrical */
+    .nav-botanical {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 0 2.8rem 0;
+      border-bottom: 1px solid var(--border-soft);
+      margin-bottom: 3rem;
+      position: relative;
+    }
+    .nav-botanical::after {
+      content: '⟡';
+      font-size: 1.8rem;
+      color: var(--sage);
+      position: absolute;
+      right: 0;
+      bottom: -0.9rem;
+      opacity: 0.3;
+    }
+    .logo {
+      font-family: 'Instrument Serif', serif;
+      font-size: 2.2rem;
+      line-height: 1;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+    .logo span {
+      display: block;
+      font-size: 0.9rem;
+      font-family: 'Public Sans', sans-serif;
+      font-weight: 400;
+      letter-spacing: 0.4em;
+      text-transform: uppercase;
+      color: var(--sage);
+      margin-top: 0.2rem;
+    }
+    .nav-links {
+      display: flex;
+      gap: 2.2rem;
+      font-size: 0.95rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+    }
+    .nav-links a {
+      color: var(--ink);
+      border-bottom: 1px solid transparent;
+      transition: 0.2s;
+    }
+    .nav-links a:hover { border-bottom-color: var(--gold); color: var(--moss); }
+
+    /* terms page specific */
+    .terms-header {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      margin-bottom: 3.5rem;
+      align-items: center;
+    }
+    .terms-header h1 {
+      font-size: 3.6rem;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+    }
+    .terms-header .subhead {
+      font-size: 1.2rem;
+      border-left: 6px solid var(--gold);
+      padding-left: 2rem;
+      color: #2f423f;
+    }
+    .terms-header .subhead em {
+      font-style: italic;
+      font-family: 'Instrument Serif', serif;
+    }
+    .terms-intro {
+      background: #eae5db;
+      padding: 1.8rem 2.5rem;
+      border-radius: 2rem 0.5rem 2rem 0.5rem;
+      margin-bottom: 2.5rem;
+      font-size: 1.05rem;
+    }
+    .terms-block {
+      background: white;
+      padding: 2.5rem 3rem;
+      border-radius: 1.5rem 0.5rem 1.5rem 0.5rem;
+      box-shadow: var(--shadow-card);
+      border: 1px solid rgba(218, 210, 196, 0.3);
+      margin: 2rem 0 3rem;
+    }
+    .terms-block h2 {
+      font-size: 2.2rem;
+      margin-top: 1.8rem;
+      margin-bottom: 0.8rem;
+      border-bottom: 1px solid var(--dust);
+      padding-bottom: 0.4rem;
+    }
+    .terms-block h2:first-of-type {
+      margin-top: 0;
+    }
+    .terms-block p {
+      margin: 1rem 0;
+      color: #2d3f3d;
+    }
+    .terms-block ul {
+      margin: 0.8rem 0 1.2rem 1.8rem;
+      list-style-type: '— ';
+    }
+    .terms-block ul li {
+      margin: 0.4rem 0;
+      padding-left: 0.5rem;
+    }
+    .terms-highlight {
+      background: #f0ece3;
+      padding: 1.5rem 2.2rem;
+      border-radius: 1.2rem 0.3rem 1.2rem 0.3rem;
+      border-left: 8px solid var(--sage);
+      margin: 1.8rem 0;
+    }
+    .terms-highlight strong {
+      color: var(--moss);
+    }
+    .last-updated {
+      display: inline-block;
+      background: var(--dust);
+      padding: 0.3rem 1.2rem;
+      border-radius: 40px;
+      font-size: 0.8rem;
+      letter-spacing: 0.04em;
+      color: #2d423e;
+      margin-top: 0.5rem;
+    }
+
+    /* footer */
+    .footer-handmade {
+      margin-top: 5rem;
+      padding: 3rem 0 2rem;
+      border-top: 1px solid var(--border-soft);
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 2.5rem;
+      font-size: 0.9rem;
+    }
+    .footer-handmade .col p {
+      margin: 0.6rem 0;
+      color: #3b4f4a;
+    }
+    .footer-handmade .col a {
+      display: block;
+      margin: 0.4rem 0;
+      color: var(--ink);
+      border-bottom: 1px dotted transparent;
+      width: fit-content;
+    }
+    .footer-handmade .col a:hover { border-bottom-color: var(--gold); }
+    .footer-handmade .logo-mini {
+      font-family: 'Instrument Serif', serif;
+      font-size: 1.8rem;
+    }
+    .footer-handmade .logo-mini span {
+      display: block;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      font-family: 'Public Sans', sans-serif;
+      color: var(--sage);
+    }
+    @media (max-width: 900px) {
+      .terms-header { grid-template-columns: 1fr; gap: 1.5rem; }
+      .footer-handmade { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 600px) {
+      .nav-botanical { flex-direction: column; align-items: start; gap: 1rem; }
+      .nav-links { flex-wrap: wrap; gap: 1.2rem; }
+      .footer-handmade { grid-template-columns: 1fr; }
+      .terms-block { padding: 1.5rem; }
+    }
+    .read-more {
+      font-weight: 500;
+      font-size: 0.9rem;
+      border: 1px solid var(--sage);
+      padding: 0.4rem 1.4rem;
+      border-radius: 40px;
+      display: inline-block;
+      transition: 0.2s;
+      background: transparent;
+      margin-top: 1rem;
+    }
+    .read-more:hover {
+      background: var(--moss);
+      color: white;
+      border-color: var(--moss);
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <!-- navigation (identical to about / index) -->
+  <nav class="nav-botanical">
+    <div class="logo">Kalloris <span>Greenbriar Court</span></div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="terms.html" style="border-bottom-color: var(--gold);">Terms Of Privacy</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookies.html">Cookies Policy</a>
+      <a href="categories.html">Categories</a>
+      <a href="disclamier.html">Disclaimer</a>
+    </div>
+  </nav>
+
+  <!-- terms header: asymmetrical, botanical tone -->
+  <div class="terms-header">
+    <div>
+      <h1>Terms of <br>the Court</h1>
+      <div class="subhead"><em>guidelines for the herbarium</em> — use, sharing, and respect.</div>
+    </div>
+    <div style="background: #e2d9cb; padding: 1.8rem 2rem; border-radius: 2rem 0.5rem 2rem 0.5rem; border: 1px solid white;">
+      <p style="font-size: 1.1rem; margin-bottom: 0.5rem;">« Every entry is a living document: handle with care, cite with grace, and share with the soil in mind. »</p>
+      <span style="display: block; text-align: right; font-style: italic; color: var(--sage);">— from the Court's charter</span>
+    </div>
+  </div>
+
+  <!-- intro / stats -->
+  <div class="terms-intro">
+    <p><strong>Welcome to the Greenbriar Court.</strong> These terms govern your use of Kalloris and our herbarium journal. By reading, contributing, or sharing, you agree to tend this space with the same care we give to our gardens. This page was last reviewed on <strong>28 July 2026</strong>.</p>
+  </div>
+
+  <!-- main terms content (structured blocks) -->
+  <div class="terms-block">
+    <h2>1. Use of content</h2>
+    <p>All botanical notes, essays, illustrations, and field observations published on Kalloris are the intellectual property of the Greenbriar Court and its contributors. You are welcome to:</p>
+    <ul>
+      <li>Read, print, and share for personal, non‑commercial use.</li>
+      <li>Cite excerpts with proper attribution to the author and the journal.</li>
+      <li>Link to our pages freely — we encourage the spread of botanical wisdom.</li>
+    </ul>
+    <p>Commercial use, republication, or adaptation of our content without explicit permission is not permitted. For inquiries, please <a href="contact.html">contact the keepers</a>.</p>
+
+    <h2>2. Community &amp; contributions</h2>
+    <p>Kalloris is a shared space for gardeners, botanists, and nature‑led creators. If you submit observations, drawings, or notes to the Court, you grant us a non‑exclusive, perpetual license to publish, archive, and share your work within the journal. You retain ownership of your original material.</p>
+    <div class="terms-highlight">
+      <strong>⟡ Good practice:</strong> We ask that contributors respect the privacy of wild places and do not share exact locations of rare or endangered species. Let the land remain wild.
+    </div>
+
+    <h2>3. Privacy &amp; data</h2>
+    <p>We collect minimal data — only what is necessary to maintain the journal and communicate with our community. Our <a href="privacy.html">Privacy Policy</a> and <a href="cookies.html">Cookies Policy</a> detail how we handle information. By using Kalloris, you consent to our data practices as described.</p>
+    <ul>
+      <li>We do not sell or trade your personal information.</li>
+      <li>You may request deletion of your data at any time.</li>
+      <li>We use cookies solely to improve user experience and analytics.</li>
+    </ul>
+
+    <h2>4. Disclaimer</h2>
+    <p>The content on Kalloris is for educational and informational purposes only. While we strive for accuracy, we do not guarantee the completeness or applicability of any botanical or horticultural advice. Always consult local experts and conduct your own research before applying any techniques to your garden.</p>
+    <p>See our full <a href="disclamier.html">Disclaimer</a> for more details.</p>
+
+    <h2>5. Changes to terms</h2>
+    <p>We may update these terms from time to time to reflect changes in our practices or legal requirements. We will notify you of significant changes through a notice on the journal. Your continued use of Kalloris constitutes acceptance of the revised terms.</p>
+    <div style="display: flex; justify-content: flex-end; margin-top: 1.2rem;">
+      <span class="last-updated">Last amended: 28 July 2026</span>
+    </div>
+  </div>
+
+  <!-- additional note / call to action -->
+  <div style="background: #f0ece3; padding: 2rem 2.5rem; border-radius: 2rem 0.5rem 2rem 0.5rem; margin: 2rem 0;">
+    <p style="font-size: 1.1rem; margin-bottom: 0.5rem;">🌱 <strong>Questions or concerns?</strong> The Court is always open. Reach out to our team and we’ll respond as swiftly as a spring shoot.</p>
+    <a href="contact.html" class="read-more" style="background: var(--moss); color: white; border-color: var(--moss);">Contact the keepers →</a>
+  </div>
+
+  <!-- footer (matching style) -->
+  <footer class="footer-handmade">
+    <div class="col">
+      <div class="logo-mini">Kalloris <span>Greenbriar Court</span></div>
+      <p style="margin-top:0.8rem; max-width: 260px;">A hand‑bound herbarium journal for the curious gardener. Established 2026.</p>
+    </div>
+    <div class="col">
+      <strong>Explore</strong>
+      <a href="#">Blog</a>
+      <a href="#">Categories</a>
+      <a href="#">Authors</a>
+      <a href="#">Archive</a>
+    </div>
+    <div class="col">
+      <strong>Information</strong>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+      <a href="#">FAQ</a>
+      <a href="#">Resources</a>
+    </div>
+    <div class="col">
+      <strong>Policies</strong>
+      <a href="#">Privacy &amp; Terms</a>
+      <a href="#">Cookie policy</a>
+      <a href="#">Disclaimer</a>
+      <a href="#">Editorial policy</a>
+    </div>
+  </footer>
+  <div style="margin-top:2rem; padding-top:1rem; border-top:1px solid #ddd6c8; font-size:0.75rem; display:flex; justify-content:space-between; flex-wrap:wrap;">
+    <span>© 2026 Kalloris · Greenbriar Court. All rights reserved.</span>
+    <span>🌿 Sitemap · Privacy · Terms</span>
+  </div>
+</div>
+</body>
+</html>
